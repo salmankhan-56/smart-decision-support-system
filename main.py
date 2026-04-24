@@ -1,2 +1,0 @@
-print("Welcome to smart-decision-support-system")
-print("This is the main program file.")
